@@ -81,12 +81,12 @@ title: Qizhe Cai
 
     <div class="box">
       <h2 id="publications">Selected Publications</h2>
-	  <div class="publication">
-	 	<p><strong>Understanding Host Network Stack Latency</strong><br>
-	  	Tianyu Zuo, Jaehyun Hwang, Ao Tang, Rachit Agarwal, Qizhe Cai<br>
-	  	<i>ACM SIGCOMM 2026</i><br>
-      <a href="{{ '/papers/latency.pdf' | relative_url }}">[paper]</a>
-	  </div>
+      <div class="publication">
+        <p><strong>Understanding Host Network Stack Latency</strong><br>
+        Tianyu Zuo, Jaehyun Hwang, Ao Tang, Rachit Agarwal, Qizhe Cai<br>
+        <i>ACM SIGCOMM 2026</i><br>
+        <a href="{{ '/papers/latency.pdf' | relative_url }}">[paper]</a></p>
+      </div>
       <div class="publication">
         <p><strong>When DDIO Meets Page Coloring: Revisiting DDIO Performance with Sepia</strong><br>
         Changwoo Song, Sanghyun Kim, Jinhyeok Oh, Qizhe Cai, Joonsung Kim, Jaehyun Hwang<br>
