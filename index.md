@@ -85,13 +85,14 @@ title: Qizhe Cai
 	 	<p><strong>Understanding Host Network Stack Latency</strong><br>
 	  	Tianyu Zuo, Jaehyun Hwang, Ao Tang, Rachit Agarwal, Qizhe Cai<br>
 	  	<i>ACM SIGCOMM 2026</i><br>
-	  	<a href="#">[paper]</a></p>
+      <a href="{{ '/papers/latency.pdf' | relative_url }}">[paper]</a>
 	  </div>
       <div class="publication">
         <p><strong>When DDIO Meets Page Coloring: Revisiting DDIO Performance with Sepia</strong><br>
         Changwoo Song, Sanghyun Kim, Jinhyeok Oh, Qizhe Cai, Joonsung Kim, Jaehyun Hwang<br>
         <i>USENIX OSDI 2026</i><br>
-        <a href="#">[paper]</a></p>
+        <a href="{{ '/papers/sepia.pdf' | relative_url }}">[paper]</a>
+        <a href="https://github.com/skku-syslab/sepia">[github]</a></p>
       </div>
 
       <div class="publication">
