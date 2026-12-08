@@ -47,14 +47,14 @@ title: Qizhe Cai
         My research broadly spans computer networks, operating systems, and computer hardware.
       </p>
 
-<!--       <div class="highlight-box">
+      <div class="highlight-box">
         <p>
-          I am recruiting Ph.D. students for Fall 2026. If you are interested in working with me,
+          I am recruiting Ph.D. students for Fall 2027. If you are interested in working with me,
           please email me with your CV and research interests. Please also apply to the
           <a href="https://engineering.virginia.edu/department/computer-science/academics/graduate-programs/phd-computer-science">UVA CS Ph.D. program</a>
           and mention my name in your statement.
         </p>
-      </div> -->
+      </div>
     </div>
 
     <div class="box">
