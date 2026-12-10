@@ -173,6 +173,7 @@ title: Qizhe Cai
     <div class="box">
       <h2 id="teaching">Teaching</h2>
       <ul class="simple-list">
+        <li>Fall 2026: <a href="https://www.qizhecai.com/cs6501-fall26/">CS 6501: Datacenter Network Infrastructure</a></li>
         <li>Spring 2026: <a href="https://www.qizhecai.com/cs4457-sp26/">CS 4457: Computer Networks</a></li>
         <li>Fall 2025: <a href="https://www.qizhecai.com/cs6501-fall25/">CS 6501: Datacenter Network Infrastructure</a></li>
       </ul>
