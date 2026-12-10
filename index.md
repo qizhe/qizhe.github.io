@@ -178,17 +178,26 @@ title: Qizhe Cai
       </ul>
     </div>
 
-    <div class="box">
-      <h2 id="service">Service</h2>
+    <h3>Program Committee Member</h3>
+    <ul class="simple-list">
+      <li><strong>2027:</strong>
+        <a href="https://conferences.sigcomm.org/sigcomm/2027/">SIGCOMM</a>,
+        <a href="https://sosp.org/">SOSP</a>,
+        <a href="https://atc.sigops.org/2027/">ATC</a>
+      </li>
+      <li><strong>2026:</strong>
+        <a href="https://conferences.sigcomm.org/sigcomm/2026/#!/home">SIGCOMM</a>,
+        <a href="https://conferences.sigcomm.org/co-next/2026/#!/home">CoNEXT</a>,
+        <a href="https://www.usenix.org/conference/nsdi26">NSDI</a>
+      </li>
+      <li><strong>2025:</strong>
+        <a href="https://conferences.sigcomm.org/sigcomm/2025/">SIGCOMM</a> (AEC Co-Chair)
+      </li>
+      <li><strong>2024:</strong>
+        <a href="https://sysdw24.github.io">SOSP SysDW Workshop</a>
+      </li>
+    </ul>
 
-      <h3>Program Committee Member</h3>
-      <ul class="simple-list">
-        <li><a href="https://conferences.sigcomm.org/sigcomm/2026/#!/home">SIGCOMM 2026</a></li>
-        <li><a href="https://conferences.sigcomm.org/co-next/2026/#!/home">CoNEXT 2026</a></li>
-        <li><a href="https://www.usenix.org/conference/nsdi26#venue">NSDI 2026</a></li>
-        <li><a href="https://conferences.sigcomm.org/sigcomm/2025/">SIGCOMM 2025 (AEC Co-Chair)</a></li>
-        <li><a href="https://sysdw24.github.io">SOSP SysDW Workshop 2024</a></li>
-      </ul>
 
       <h3>External Reviewer</h3>
       <ul class="simple-list">
